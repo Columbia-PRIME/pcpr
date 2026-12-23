@@ -394,7 +394,7 @@ $\xi$ is relatively low, e.g. $\xi = 0.05$, or 5%, and $K$ is relatively high, e
 
 ### Interpretation of results
 
-Once the grid search of has been conducted, the optimal hyperparameters can be chosen by examining the output
+Once the grid search has been conducted, the optimal hyperparameters can be chosen by examining the output
 statistics `summary_stats`. Below are a few suggestions for how to interpret the `summary_stats` table:
 
 * Generally speaking, the first thing a user will want to inspect is the `rel_err` statistic, capturing the

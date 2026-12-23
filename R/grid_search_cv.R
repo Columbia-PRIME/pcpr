@@ -46,7 +46,7 @@
 #' to overfitting to the relatively few selected test sets.
 #'
 #' @section Interpretaion of results:
-#' Once the grid search of has been conducted, the optimal hyperparameters can
+#' Once the grid search has been conducted, the optimal hyperparameters can
 #' be chosen by examining the output statistics `summary_stats`. Below are a
 #' few suggestions for how to interpret the `summary_stats` table:
 #' * Generally speaking, the first thing a user will want to inspect is the

@@ -185,7 +185,7 @@ to overfitting to the relatively few selected test sets.
 
 \section{Interpretaion of results}{
 
-Once the grid search of has been conducted, the optimal hyperparameters can
+Once the grid search has been conducted, the optimal hyperparameters can
 be chosen by examining the output statistics \code{summary_stats}. Below are a
 few suggestions for how to interpret the \code{summary_stats} table:
 \itemize{
